@@ -1,0 +1,7 @@
+id	region	result	internal_note
+a1	north	pass	omit-a
+a2	north	retry	omit-b
+a3	north	pass	omit-c
+w1	west	pass	omit-d
+w2	west	retry	omit-e
+s1	south	pass	omit-f

@@ -1,0 +1,6 @@
+id	region	result
+a2	north	retry
+a3	north	pass
+s1	south	pass
+w1	west	pass
+w2	west	retry
